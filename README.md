@@ -18,7 +18,7 @@
 
 | Categoría | Progreso | Estado |
 | :--- | :---: | :---: |
-| 🧩 **Ejercicios Lógicos** | 0 / 101 | ⏳ En proceso |
+| 🧩 **Ejercicios Lógicos** | 006 / 101 | ⏳ En proceso |
 | 🗺️ **Roadmap de Retos** | 0 / 51 | ⏳ En proceso |
 | ⚙️ **Lógica Aplicada** | 0 / X | ⏳ En proceso |
 | ⚡ **Mini Retos** | 0 / X | ⏳ En proceso |
