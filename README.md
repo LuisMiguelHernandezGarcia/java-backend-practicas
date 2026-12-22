@@ -6,7 +6,7 @@
 
 # Categorías de Retos
 
-- **`01-ejercicios-logicos/`**: 30 retos para pulir algoritmos y estructuras de datos (sacados de https://retosdeprogramacion.com/ejercicios/).
+- **`01-ejercicios-logicos/`**: 20 retos para pulir algoritmos y estructuras de datos (sacados de https://retosdeprogramacion.com/ejercicios/).
 - **`02-proyectos-completos/`**: Aplicaciones backend/CLI completas construidas paso a paso[cite: 5].
 
 ---
@@ -15,7 +15,7 @@
 
 | Categoría | Progreso | Estado |
 | :--- | :---: | :---: |
-| 🧩 **Ejercicios Lógicos** | 010| ⏳ En proceso |
+| 🧩 **Ejercicios Lógicos** | 020| 020|
 | 🚀 **Proyectos Completos** | 0 | ⏳ En proceso |
 
 ---
