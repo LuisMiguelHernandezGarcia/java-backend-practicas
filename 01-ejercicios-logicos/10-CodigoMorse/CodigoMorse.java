@@ -1,6 +1,6 @@
 /*
  * Crea un programa que sea capaz de transformar texto natural a código
- * morse y viceversa.
+ * morse.
  * - Debe detectar automáticamente de qué tipo se trata y realizar
  *   la conversión.
  * - En morse se soporta raya "—", punto ".", un espacio " " entre letras
@@ -9,8 +9,8 @@
  *   https://es.wikipedia.org/wiki/Código_morse.
  * 
  *  javac -encoding UTF-8 .\CodigoMorse.java
- *  [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
- *  [Console]::InputEncoding = [System.Text.Encoding]::UTF8
+ *  [Console]::OutputEncoding = [System.Text.Encoding]::UTF8 
+ *  [Console]::InputEncoding = [System.Text.Encoding]::UTF8 
  *  java CodigoMorse
 */
 import java.util.HashMap;
